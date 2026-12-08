@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>瑶瑶的好奇时间</title>
+    <link>https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/</link>
+    <atom:link href="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
+    <language>zh-CN</language>
+    <copyright>© 2026 瑶瑶的好奇时间</copyright>
+    <lastBuildDate>Tue, 08 Dec 2026 02:58:00 GMT</lastBuildDate>
+    <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
+    <itunes:author>小慕和乐乐</itunes:author>
+    <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>小慕和乐乐</itunes:name>
+      <itunes:email>15726020726@163.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://raw.githubusercontent.com/yaoyao-haoqi/yaoyao-podcast-feed/main/cover.png"/>
+    <image>
+      <title>瑶瑶的好奇时间</title>
+      <link>https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/</link>
+      <url>https://raw.githubusercontent.com/yaoyao-haoqi/yaoyao-podcast-feed/main/cover.png</url>
+    </image>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Education"/>
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么月亮会变形状</title>
+      <description>小慕和乐乐给瑶瑶讲月亮为什么一会儿圆一会儿弯，用橙子和手电筒的比喻讲月相变化。AI Generated</description>
+      <pubDate>Tue, 08 Dec 2026 01:03:59 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-090a7961-c427-4187-a1aa-26dbb2e2a5cd.mp3" length="5446782" type="audio/mpeg"/>
+      <guid isPermaLink="false">9f371d6e-44cb-4478-8f61-0aa30352dfad</guid>
+      <itunes:duration>339</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲月亮为什么一会儿圆一会儿弯，用橙子和手电筒的比喻讲月相变化。</itunes:summary>
+    </item>
+  </channel>
+</rss>
