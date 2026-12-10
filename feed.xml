@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 00:31:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:35:34 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>人为什么活得越久，年龄越大？</title>
+      <description>小慕和乐乐给瑶瑶讲年龄是怎么数出来的：生日、年轮和四季，每长一岁就多会一样本领，年龄越大知道的越多。AI Generated</description>
+      <pubDate>Thu, 10 Dec 2026 00:35:34 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-083bc044-4e05-4588-a975-8f275d8a20bf.mp3" length="6525822" type="audio/mpeg"/>
+      <guid isPermaLink="false">4e28cf27-62bb-498f-9a47-ac372ea8458f</guid>
+      <itunes:duration>406</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲年龄是怎么数出来的：生日、年轮和四季，每长一岁就多会一样本领，年龄越大知道的越多。</itunes:summary>
+    </item>
     <item>
       <title>花为什么越开越大？</title>
       <description>小慕和乐乐给瑶瑶讲花为什么越开越大：花苞像合起来的小雨伞，花瓣喝水胀大、像扇子一样展开，吸引小蜜蜂传花粉结出种子。AI Generated</description>
