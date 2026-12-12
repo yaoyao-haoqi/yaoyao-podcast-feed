@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 00:33:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:30:38 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>恐龙为什么灭绝了</title>
+      <description>小慕和乐乐给瑶瑶讲恐龙为什么不见了：大石头撞地球，灰尘挡住太阳，植物长不好，恐龙找不到吃的；小鸟是恐龙的亲戚。AI Generated</description>
+      <pubDate>Sat, 12 Dec 2026 00:30:38 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-2957248c-e234-4095-898b-38c20fb7e51f.mp3" length="6250110" type="audio/mpeg"/>
+      <guid isPermaLink="false">1b59db02-10fd-4956-aea8-83f1c0fb9e4b</guid>
+      <itunes:duration>389</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲恐龙为什么不见了：大石头撞地球，灰尘挡住太阳，植物长不好，恐龙找不到吃的；小鸟是恐龙的亲戚。</itunes:summary>
+    </item>
     <item>
       <title>为什么天是蓝的</title>
       <description>小慕和乐乐给瑶瑶讲天为什么是蓝蓝的：太阳光是彩色的，空气里的小颗粒把蓝光弹得到处都是，白云为什么是白的，傍晚的天为什么是红的。AI Generated</description>
