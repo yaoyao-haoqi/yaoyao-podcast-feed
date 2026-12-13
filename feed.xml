@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 00:30:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:30:27 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>蚂蚁头上为什么会长出小蘑菇？</title>
+      <description>小慕和乐乐给瑶瑶讲蚂蚁头上为什么会长出小蘑菇：蚁生虫草像灰尘一样小的种子落在蚂蚁身上，蚂蚁爬到高处咬住叶子，小蘑菇从头顶长出来，像冬虫夏草的亲戚。AI Generated</description>
+      <pubDate>Sun, 13 Dec 2026 00:30:27 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-910262b0-96c7-418c-a638-8c6ab922ae6f.mp3" length="5371134" type="audio/mpeg"/>
+      <guid isPermaLink="false">f5018023-59aa-418a-b914-fc9a055abe68</guid>
+      <itunes:duration>334</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲蚂蚁头上为什么会长出小蘑菇：蚁生虫草像灰尘一样小的种子落在蚂蚁身上，蚂蚁爬到高处咬住叶子，小蘑菇从头顶长出来，像冬虫夏草的亲戚。</itunes:summary>
+    </item>
     <item>
       <title>恐龙为什么灭绝了</title>
       <description>小慕和乐乐给瑶瑶讲恐龙为什么不见了：大石头撞地球，灰尘挡住太阳，植物长不好，恐龙找不到吃的；小鸟是恐龙的亲戚。AI Generated</description>
