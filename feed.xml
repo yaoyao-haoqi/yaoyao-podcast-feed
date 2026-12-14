@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 00:30:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:30:54 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>河流为什么弯弯曲曲的？</title>
+      <description>小慕和乐乐给瑶瑶讲河流为什么弯弯曲曲：水喜欢走最轻松的路，山里直、平原弯，外侧冲刷、内侧堆沙，弯越变越大，太弯了还会留下月亮一样的牛轭湖。AI Generated</description>
+      <pubDate>Mon, 14 Dec 2026 00:30:54 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-cd04661a-0304-4a3a-9ab3-1aa9d484ba1f.mp3" length="6485502" type="audio/mpeg"/>
+      <guid isPermaLink="false">3a2ab427-9942-4ed0-b076-3a1b73dadb53</guid>
+      <itunes:duration>404</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲河流为什么弯弯曲曲：水喜欢走最轻松的路，山里直、平原弯，外侧冲刷、内侧堆沙，弯越变越大，太弯了还会留下月亮一样的牛轭湖。</itunes:summary>
+    </item>
     <item>
       <title>蚂蚁头上为什么会长出小蘑菇？</title>
       <description>小慕和乐乐给瑶瑶讲蚂蚁头上为什么会长出小蘑菇：蚁生虫草像灰尘一样小的种子落在蚂蚁身上，蚂蚁爬到高处咬住叶子，小蘑菇从头顶长出来，像冬虫夏草的亲戚。AI Generated</description>
