@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 00:32:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:32:04 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>企鹅为什么不怕冷？</title>
+      <description>小慕和乐乐给瑶瑶讲企鹅为什么不怕冷：厚厚的脂肪像羽绒服，密密的羽毛像瓦片，聪明的脚会留住热量，小企鹅挤在一起取暖，企鹅爸爸在冬天里孵蛋。AI Generated</description>
+      <pubDate>Wed, 16 Dec 2026 00:32:04 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-8ab4bcf0-8974-4a9f-b983-63ae48f3964a.mp3" length="5650148" type="audio/mpeg"/>
+      <guid isPermaLink="false">7b30f22b-d6eb-4505-af95-22757da07d5a</guid>
+      <itunes:duration>351</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲企鹅为什么不怕冷：厚厚的脂肪像羽绒服，密密的羽毛像瓦片，聪明的脚会留住热量，小企鹅挤在一起取暖，企鹅爸爸在冬天里孵蛋。</itunes:summary>
+    </item>
     <item>
       <title>病毒和细菌有什么不一样？</title>
       <description>小慕和乐乐给瑶瑶讲病毒和细菌有什么不一样：细菌自己会吃东西会长大，病毒要钻进身体里才能复制自己，流感就是病毒感冒，发烧是身体里的小卫士在打仗。AI Generated</description>
