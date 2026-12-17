@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 00:32:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:36:39 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>彩虹是怎么出来的？</title>
+      <description>小慕和乐乐给瑶瑶讲彩虹是怎么出来的：太阳光是七种颜色绑在一起，穿过雨后的小水滴就分开排好队，太阳在背后、雨在前面才能看到彩虹。AI Generated</description>
+      <pubDate>Thu, 17 Dec 2026 01:36:39 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-4785a59d-f4d3-46df-aff7-f5b02ff6a2b4.mp3" length="6188132" type="audio/mpeg"/>
+      <guid isPermaLink="false">0c046a7b-f3c4-4adf-9fc8-8e80b249726d</guid>
+      <itunes:duration>385</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲彩虹是怎么出来的：太阳光是七种颜色绑在一起，穿过雨后的小水滴就分开排好队，太阳在背后、雨在前面才能看到彩虹。</itunes:summary>
+    </item>
     <item>
       <title>企鹅为什么不怕冷？</title>
       <description>小慕和乐乐给瑶瑶讲企鹅为什么不怕冷：厚厚的脂肪像羽绒服，密密的羽毛像瓦片，聪明的脚会留住热量，小企鹅挤在一起取暖，企鹅爸爸在冬天里孵蛋。AI Generated</description>
