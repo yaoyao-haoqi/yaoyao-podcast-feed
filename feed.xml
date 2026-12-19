@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 00:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:33:29 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>小猫为什么总爱睡觉？</title>
+      <description>小慕和乐乐给瑶瑶讲小猫为什么总爱睡觉：小猎手要攒力气，打盹和深睡不一样，清晨和傍晚最精神，睡觉的时候还在长身体。AI Generated</description>
+      <pubDate>Sat, 19 Dec 2026 00:33:29 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-f4736fd5-3a5e-4f43-b5c6-8acd61d18246.mp3" length="5974628" type="audio/mpeg"/>
+      <guid isPermaLink="false">73b654e5-19fb-41dc-a3cb-dc4cde1bde72</guid>
+      <itunes:duration>372</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲小猫为什么总爱睡觉：小猎手要攒力气，打盹和深睡不一样，清晨和傍晚最精神，睡觉的时候还在长身体。</itunes:summary>
+    </item>
     <item>
       <title>为什么会下雪？</title>
       <description>小慕和乐乐给瑶瑶讲为什么会下雪：云里的小水滴变冷变成六角小冰晶，飘下来就是雪；雪花没有两片一样，雪被子还会保护小草。AI Generated</description>
