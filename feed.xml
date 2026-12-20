@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 00:33:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:37:04 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>小蜜蜂怎么找到回家的路</title>
+      <description>小慕和乐乐给瑶瑶讲小蜜蜂怎么找到回家的路：看太阳认方向，跳八字舞报信，记住路上的味道和样子；开头、中间和结尾是瑶瑶自己录的声音，其余部分由 AI 生成。AI Generated</description>
+      <pubDate>Sun, 20 Dec 2026 00:37:04 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-9d919a64-2026-12-20.mp3" length="5031436" type="audio/mpeg"/>
+      <guid isPermaLink="false">433288e3-d487-4bb7-a3ff-006d7df6acbb</guid>
+      <itunes:duration>314</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲小蜜蜂怎么找到回家的路：看太阳认方向，跳八字舞报信，记住路上的味道和样子；开头、中间和结尾是瑶瑶自己录的声音，其余部分由 AI 生成。</itunes:summary>
+    </item>
     <item>
       <title>小猫为什么总爱睡觉？</title>
       <description>小慕和乐乐给瑶瑶讲小猫为什么总爱睡觉：小猎手要攒力气，打盹和深睡不一样，清晨和傍晚最精神，睡觉的时候还在长身体。AI Generated</description>
