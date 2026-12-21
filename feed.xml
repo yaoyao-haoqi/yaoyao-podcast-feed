@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:37:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:32:42 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么房子外面比较冷，房子里面就那么暖和</title>
+      <description>小慕和乐乐给瑶瑶讲为什么屋里比屋外暖和：房子像一件大棉袄，也像一个大保温杯，墙和窗户挡住外面的冷空气，留住屋里的暖气；开头是瑶瑶自己录的问题。AI Generated</description>
+      <pubDate>Mon, 21 Dec 2026 00:32:42 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-f810ce8e-2026-12-21.mp3" length="4363495" type="audio/mpeg"/>
+      <guid isPermaLink="false">8d994636-3d29-44f5-aeb7-10deeab6a8e5</guid>
+      <itunes:duration>323</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么屋里比屋外暖和：房子像一件大棉袄，也像一个大保温杯，墙和窗户挡住外面的冷空气，留住屋里的暖气；开头是瑶瑶自己录的问题。</itunes:summary>
+    </item>
     <item>
       <title>小蜜蜂怎么找到回家的路</title>
       <description>小慕和乐乐给瑶瑶讲小蜜蜂怎么找到回家的路：看太阳认方向，跳八字舞报信，记住路上的味道和样子；开头、中间和结尾是瑶瑶自己录的声音，其余部分由 AI 生成。AI Generated</description>
