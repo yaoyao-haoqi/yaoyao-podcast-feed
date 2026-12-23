@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 00:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:35:25 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么小狗狗和小猫猫有毛</title>
+      <description>小慕和乐乐给瑶瑶讲为什么小狗狗和小猫猫有毛：毛是它们穿在身上的衣服、被子和小雨伞，能保暖、能挡雨、能保护皮肤，还会换毛、能帮它们藏起来；开头、中间和结尾是瑶瑶自己录的声音。AI Generated</description>
+      <pubDate>Wed, 23 Dec 2026 00:35:25 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-d1d26483-2026-12-23.mp3" length="4344527" type="audio/mpeg"/>
+      <guid isPermaLink="false">ef103106-1f5f-40c7-8541-f79fa01effd7</guid>
+      <itunes:duration>303</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么小狗狗和小猫猫有毛：毛是它们穿在身上的衣服、被子和小雨伞，能保暖、能挡雨、能保护皮肤，还会换毛、能帮它们藏起来；开头、中间和结尾是瑶瑶自己录的声音。</itunes:summary>
+    </item>
     <item>
       <title>为什么飞机飞过去的时候有条白线</title>
       <description>小慕和乐乐给瑶瑶讲飞机飞过去为什么会留下一条白线：发动机呼出的热气遇到高空的冷空气，变成小水珠和小冰晶，就画出了一条白云；开头、中间和结尾是瑶瑶自己录的声音。AI Generated</description>
