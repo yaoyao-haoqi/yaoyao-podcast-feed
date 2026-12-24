@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 00:35:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:30:42 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么小朋友有爸爸妈妈</title>
+      <description>小慕和乐乐给瑶瑶讲为什么小朋友有爸爸妈妈：每个人都先是别人的孩子，长大了又变成别人的爸爸妈妈，一代一代像大树、像套娃、像接力跑一样传下去；开头和结尾是瑶瑶自己录的声音。AI Generated</description>
+      <pubDate>Thu, 24 Dec 2026 00:30:42 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-aea41186-2026-12-24.mp3" length="4372284" type="audio/mpeg"/>
+      <guid isPermaLink="false">145ae0e5-8498-40e2-9626-657505d847c8</guid>
+      <itunes:duration>320</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么小朋友有爸爸妈妈：每个人都先是别人的孩子，长大了又变成别人的爸爸妈妈，一代一代像大树、像套娃、像接力跑一样传下去；开头和结尾是瑶瑶自己录的声音。</itunes:summary>
+    </item>
     <item>
       <title>为什么小狗狗和小猫猫有毛</title>
       <description>小慕和乐乐给瑶瑶讲为什么小狗狗和小猫猫有毛：毛是它们穿在身上的衣服、被子和小雨伞，能保暖、能挡雨、能保护皮肤，还会换毛、能帮它们藏起来；开头、中间和结尾是瑶瑶自己录的声音。AI Generated</description>
