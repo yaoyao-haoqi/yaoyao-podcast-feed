@@ -1,1 +1,239 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHJzcyB2ZXJzaW9uPSIyLjAiIHhtbG5zOml0dW5lcz0iaHR0cDovL3d3dy5pdHVuZXMuY29tL2R0ZHMvcG9kY2FzdC0xLjAuZHRkIiB4bWxuczphdG9tPSJodHRwOi8vd3d3LnczLm9yZy8yMDA1L0F0b20iPgogIDxjaGFubmVsPgogICAgPHRpdGxlPueRtueRtueahOWlveWlh+aXtumXtDwvdGl0bGU+CiAgICA8bGluaz5odHRwczovL3lhb3lhby1oYW9xaS5naXRodWIuaW8veWFveWFvLXBvZGNhc3QtZmVlZC88L2xpbms+CiAgICA8YXRvbTpsaW5rIGhyZWY9Imh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkL2ZlZWQueG1sIiByZWw9InNlbGYiIHR5cGU9ImFwcGxpY2F0aW9uL3Jzcyt4bWwiLz4KICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLlsI/mnIvlj4vlhbPlv4PnmoTor53popjjgIHlsI/mlYXkuovlkozlsI/nn6Xor4YgQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgIDxsYW5ndWFnZT56aC1DTjwvbGFuZ3VhZ2U+CiAgICA8Y29weXJpZ2h0PsKpIDIwMjYg55G255G255qE5aW95aWH5pe26Ze0PC9jb3B5cmlnaHQ+CiAgICA8bGFzdEJ1aWxkRGF0ZT5GcmksIDI1IERlYyAyMDI2IDAwOjMyOjE1IEdNVDwvbGFzdEJ1aWxkRGF0ZT4KICAgIDxnZW5lcmF0b3I+TXVzZSBwb2RjYXN0IGZlZWQgKHNlbGYtaG9zdGVkIG1pcnJvciBmb3IgQXBwbGUgUG9kY2FzdHMgQ29ubmVjdCk8L2dlbmVyYXRvcj4KICAgIDxpdHVuZXM6YXV0aG9yPuWwj+aFleWSjOS5kOS5kDwvaXR1bmVzOmF1dGhvcj4KICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLlsI/mnIvlj4vlhbPlv4PnmoTor53popjjgIHlsI/mlYXkuovlkozlsI/nn6Xor4bjgILoioLnm67nlLEgQUkg55Sf5oiQ77yMQUkgR2VuZXJhdGVk44CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDxpdHVuZXM6b3duZXI+CiAgICAgIDxpdHVuZXM6bmFtZT7lsI/mhZXlkozkuZDkuZA8L2l0dW5lczpuYW1lPgogICAgICA8aXR1bmVzOmVtYWlsPjE1NzI2MDIwNzI2QDE2My5jb208L2l0dW5lczplbWFpbD4KICAgIDwvaXR1bmVzOm93bmVyPgogICAgPGl0dW5lczppbWFnZSBocmVmPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veWFveWFvLWhhb3FpL3lhb3lhby1wb2RjYXN0LWZlZWQvbWFpbi9jb3Zlci5wbmciLz4KICAgIDxpbWFnZT4KICAgICAgPHRpdGxlPueRtueRtueahOWlveWlh+aXtumXtDwvdGl0bGU+CiAgICAgIDxsaW5rPmh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkLzwvbGluaz4KICAgICAgPHVybD5odHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veWFveWFvLWhhb3FpL3lhb3lhby1wb2RjYXN0LWZlZWQvbWFpbi9jb3Zlci5wbmc8L3VybD4KICAgIDwvaW1hZ2U+CiAgICA8aXR1bmVzOmNhdGVnb3J5IHRleHQ9IktpZHMgJmFtcDsgRmFtaWx5Ij4KICAgICAgPGl0dW5lczpjYXRlZ29yeSB0ZXh0PSJFZHVjYXRpb24iLz4KICAgIDwvaXR1bmVzOmNhdGVnb3J5PgogICAgPGl0dW5lczpleHBsaWNpdD5ubzwvaXR1bmVzOmV4cGxpY2l0PgogICAgPGl0dW5lczp0eXBlPmVwaXNvZGljPC9pdHVuZXM6dHlwZT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+5Zyj6K+e6ICB5Lq65piv5oCO5LmI5oqK56S854mp6YCB5Yiw5q+P5a6255qEPC90aXRsZT4KICAgICAgPGRlc2NyaXB0aW9uPuWco+ivnuiKgueJueWIq+acn++8muWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuWco+ivnuiAgeS6uuaYr+aAjuS5iOaKiuekvOeJqemAgeWIsOavj+S4gOWutueahOKAlOKAlOmpr+m5v+mbquaph+OAgeeDn+WbseWSjOiinOWtkO+8jOecn+ato+WHhuWkh+ekvOeJqeeahOaYr+WutumHjOS6uu+8jOiwgeaEv+aEj+e7meWIq+S6uuWHhuWkh+aDiuWWnO+8jOiwgeWwseaYr+Wco+ivnuiAgeS6uuOAgkFJIEdlbmVyYXRlZDwvZGVzY3JpcHRpb24+CiAgICAgIDxwdWJEYXRlPkZyaSwgMjUgRGVjIDIwMjYgMDA6MzI6MTUgR01UPC9wdWJEYXRlPgogICAgICA8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9tdXNlLmFpL3BvZGNhc3RzL21lZGlhLzE1Mjk0MDg4NzY5MTYyODkvYWJjNTExM2ItOGFiMC00YmY1LTg2MTgtYmQ1NTc2NjhlMGQxL2VwLWY5ODU1Mjg4LWQyOTItNDM3YS05NjNiLTQ0OTc4NWUyMjM1Yi5tcDMiIGxlbmd0aD0iNDU3MTEwOCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjMwMGFhYzdiLWY2MTctNDc5My1hMzYxLTFmMWFmNzJkNTAxNjwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4yODQ8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWco+ivnuiKgueJueWIq+acn++8muWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuWco+ivnuiAgeS6uuaYr+aAjuS5iOaKiuekvOeJqemAgeWIsOavj+S4gOWutueahOKAlOKAlOmpr+m5v+mbquaph+OAgeeDn+WbseWSjOiinOWtkO+8jOecn+ato+WHhuWkh+ekvOeJqeeahOaYr+WutumHjOS6uu+8jOiwgeaEv+aEj+e7meWIq+S6uuWHhuWkh+aDiuWWnO+8jOiwgeWwseaYr+Wco+ivnuiAgeS6uuOAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuS4uuS7gOS5iOWwj+aci+WPi+acieeIuOeIuOWmiOWmiDwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLkuLrku4DkuYjlsI/mnIvlj4vmnInniLjniLjlpojlpojvvJrmr4/kuKrkurrpg73lhYjmmK/liKvkurrnmoTlranlrZDvvIzplb/lpKfkuoblj4jlj5jmiJDliKvkurrnmoTniLjniLjlpojlpojvvIzkuIDku6PkuIDku6Plg4/lpKfmoJHjgIHlg4/lpZflqIPjgIHlg4/mjqXlipvot5HkuIDmoLfkvKDkuIvljrvvvJvlvIDlpLTlkoznu5PlsL7mmK/nkbbnkbboh6rlt7HlvZXnmoTlo7Dpn7PjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5UaHUsIDI0IERlYyAyMDI2IDAwOjMwOjQyIEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkL2VwaXNvZGVzL2VwaXNvZGUtYWVhNDExODYtMjAyNi0xMi0yNC5tcDMiIGxlbmd0aD0iNDM3MjI4NCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjE0NWFlMGU1LTg0OTgtNDBlMi05NjI2LTY1NzUwNWQ4NDdjODwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zMjA8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuS4uuS7gOS5iOWwj+aci+WPi+acieeIuOeIuOWmiOWmiO+8muavj+S4quS6uumDveWFiOaYr+WIq+S6uueahOWtqeWtkO+8jOmVv+Wkp+S6huWPiOWPmOaIkOWIq+S6uueahOeIuOeIuOWmiOWmiO+8jOS4gOS7o+S4gOS7o+WDj+Wkp+agkeOAgeWDj+Wll+Wog+OAgeWDj+aOpeWKm+i3keS4gOagt+S8oOS4i+WOu++8m+W8gOWktOWSjOe7k+WwvuaYr+eRtueRtuiHquW3seW9leeahOWjsOmfs+OAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuS4uuS7gOS5iOWwj+eLl+eLl+WSjOWwj+eMq+eMq+acieavmzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLkuLrku4DkuYjlsI/ni5fni5flkozlsI/njKvnjKvmnInmr5vvvJrmr5vmmK/lroPku6znqb/lnKjouqvkuIrnmoTooaPmnI3jgIHooqvlrZDlkozlsI/pm6jkvJ7vvIzog73kv53mmpbjgIHog73mjKHpm6jjgIHog73kv53miqTnmq7ogqTvvIzov5jkvJrmjaLmr5vjgIHog73luK7lroPku6zol4/otbfmnaXvvJvlvIDlpLTjgIHkuK3pl7Tlkoznu5PlsL7mmK/nkbbnkbboh6rlt7HlvZXnmoTlo7Dpn7PjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5XZWQsIDIzIERlYyAyMDI2IDAwOjM1OjI1IEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkL2VwaXNvZGVzL2VwaXNvZGUtZDFkMjY0ODMtMjAyNi0xMi0yMy5tcDMiIGxlbmd0aD0iNDM0NDUyNyIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPmVmMTAzMTA2LTFmNWYtNDBjNy04NTQxLWY3OWZhMDFlZmZkNzwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zMDM8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuS4uuS7gOS5iOWwj+eLl+eLl+WSjOWwj+eMq+eMq+acieavm++8muavm+aYr+Wug+S7rOepv+WcqOi6q+S4iueahOiho+acjeOAgeiiq+WtkOWSjOWwj+mbqOS8nu+8jOiDveS/neaaluOAgeiDveaMoembqOOAgeiDveS/neaKpOearuiCpO+8jOi/mOS8muaNouavm+OAgeiDveW4ruWug+S7rOiXj+i1t+adpe+8m+W8gOWktOOAgeS4remXtOWSjOe7k+WwvuaYr+eRtueRtuiHquW3seW9leeahOWjsOmfs+OAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuS4uuS7gOS5iOmjnuacuumjnui/h+WOu+eahOaXtuWAmeacieadoeeZvee6vzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLpo57mnLrpo57ov4fljrvkuLrku4DkuYjkvJrnlZnkuIvkuIDmnaHnmb3nur/vvJrlj5HliqjmnLrlkbzlh7rnmoTng63msJTpgYfliLDpq5jnqbrnmoTlhrfnqbrmsJTvvIzlj5jmiJDlsI/msLTnj6DlkozlsI/lhrDmmbbvvIzlsLHnlLvlh7rkuobkuIDmnaHnmb3kupHvvJvlvIDlpLTjgIHkuK3pl7Tlkoznu5PlsL7mmK/nkbbnkbboh6rlt7HlvZXnmoTlo7Dpn7PjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5UdWUsIDIyIERlYyAyMDI2IDAwOjM1OjQ1IEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkL2VwaXNvZGVzL2VwaXNvZGUtYzNlMTRmODItMjAyNi0xMi0yMi5tcDMiIGxlbmd0aD0iNTY3MjE2OCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjU2ZDRhMzI5LWI4M2EtNGQ4Mi04MWNlLWY0NTNlMzQ3YWZjNDwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zNTQ8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusumjnuacuumjnui/h+WOu+S4uuS7gOS5iOS8mueVmeS4i+S4gOadoeeZvee6v++8muWPkeWKqOacuuWRvOWHuueahOeDreawlOmBh+WIsOmrmOepuueahOWGt+epuuawlO+8jOWPmOaIkOWwj+awtOePoOWSjOWwj+WGsOaZtu+8jOWwseeUu+WHuuS6huS4gOadoeeZveS6ke+8m+W8gOWktOOAgeS4remXtOWSjOe7k+WwvuaYr+eRtueRtuiHquW3seW9leeahOWjsOmfs+OAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuS4uuS7gOS5iOaIv+WtkOWklumdouavlOi+g+WGt++8jOaIv+WtkOmHjOmdouWwsemCo+S5iOaaluWSjDwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLkuLrku4DkuYjlsYvph4zmr5TlsYvlpJbmmpblkozvvJrmiL/lrZDlg4/kuIDku7blpKfmo4noooTvvIzkuZ/lg4/kuIDkuKrlpKfkv53muKnmna/vvIzlopnlkoznqpfmiLfmjKHkvY/lpJbpnaLnmoTlhrfnqbrmsJTvvIznlZnkvY/lsYvph4znmoTmmpbmsJTvvJvlvIDlpLTmmK/nkbbnkbboh6rlt7HlvZXnmoTpl67popjjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5Nb24sIDIxIERlYyAyMDI2IDAwOjMyOjQyIEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8veWFveWFvLWhhb3FpLmdpdGh1Yi5pby95YW95YW8tcG9kY2FzdC1mZWVkL2VwaXNvZGVzL2VwaXNvZGUtZjgxMGNlOGUtMjAyNi0xMi0yMS5tcDMiIGxlbmd0aD0iNDM2MzQ5NSIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjhkOTk0NjM2LTNkMjktNDRmNS1hZWI3LTEwZGVlYWI2YThlNTwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zMjM8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuS4uuS7gOS5iOWxi+mHjOavlOWxi+WkluaaluWSjO+8muaIv+WtkOWDj+S4gOS7tuWkp+ajieiihO+8jOS5n+WDj+S4gOS4quWkp+S/nea4qeadr++8jOWimeWSjOeql+aIt+aMoeS9j+WklumdoueahOWGt+epuuawlO+8jOeVmeS9j+Wxi+mHjOeahOaaluawlO+8m+W8gOWktOaYr+eRtueRtuiHquW3seW9leeahOmXrumimOOAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuWwj+icnOicguaAjuS5iOaJvuWIsOWbnuWutueahOi3rzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLlsI/onJzonILmgI7kuYjmib7liLDlm57lrrbnmoTot6/vvJrnnIvlpKrpmLPorqTmlrnlkJHvvIzot7PlhavlrZfoiJ7miqXkv6HvvIzorrDkvY/ot6/kuIrnmoTlkbPpgZPlkozmoLflrZDvvJvlvIDlpLTjgIHkuK3pl7Tlkoznu5PlsL7mmK/nkbbnkbboh6rlt7HlvZXnmoTlo7Dpn7PvvIzlhbbkvZnpg6jliIbnlLEgQUkg55Sf5oiQ44CCQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgICAgPHB1YkRhdGU+U3VuLCAyMCBEZWMgMjAyNiAwMDozNzowNCBHTVQ8L3B1YkRhdGU+CiAgICAgIDxlbmNsb3N1cmUgdXJsPSJodHRwczovL3lhb3lhby1oYW9xaS5naXRodWIuaW8veWFveWFvLXBvZGNhc3QtZmVlZC9lcGlzb2Rlcy9lcGlzb2RlLTlkOTE5YTY0LTIwMjYtMTItMjAubXAzIiBsZW5ndGg9IjUwMzE0MzYiIHR5cGU9ImF1ZGlvL21wZWciLz4KICAgICAgPGd1aWQgaXNQZXJtYUxpbms9ImZhbHNlIj40MzMyODhlMy1kNDg3LTRiYjctYTNmZi0wMDZkN2RmNmFjYmI8L2d1aWQ+CiAgICAgIDxpdHVuZXM6ZHVyYXRpb24+MzE0PC9pdHVuZXM6ZHVyYXRpb24+CiAgICAgIDxpdHVuZXM6ZXBpc29kZVR5cGU+ZnVsbDwvaXR1bmVzOmVwaXNvZGVUeXBlPgogICAgICA8aXR1bmVzOmV4cGxpY2l0Pm5vPC9pdHVuZXM6ZXhwbGljaXQ+CiAgICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLlsI/onJzonILmgI7kuYjmib7liLDlm57lrrbnmoTot6/vvJrnnIvlpKrpmLPorqTmlrnlkJHvvIzot7PlhavlrZfoiJ7miqXkv6HvvIzorrDkvY/ot6/kuIrnmoTlkbPpgZPlkozmoLflrZDvvJvlvIDlpLTjgIHkuK3pl7Tlkoznu5PlsL7mmK/nkbbnkbboh6rlt7HlvZXnmoTlo7Dpn7PvvIzlhbbkvZnpg6jliIbnlLEgQUkg55Sf5oiQ44CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+5bCP54yr5Li65LuA5LmI5oC754ix552h6KeJ77yfPC90aXRsZT4KICAgICAgPGRlc2NyaXB0aW9uPuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuWwj+eMq+S4uuS7gOS5iOaAu+eIseedoeinie+8muWwj+eMjuaJi+imgeaUkuWKm+awlO+8jOaJk+ebueWSjOa3seedoeS4jeS4gOagt++8jOa4heaZqOWSjOWCjeaZmuacgOeyvuelnu+8jOedoeinieeahOaXtuWAmei/mOWcqOmVv+i6q+S9k+OAgkFJIEdlbmVyYXRlZDwvZGVzY3JpcHRpb24+CiAgICAgIDxwdWJEYXRlPlNhdCwgMTkgRGVjIDIwMjYgMDA6MzM6MjkgR01UPC9wdWJEYXRlPgogICAgICA8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9tdXNlLmFpL3BvZGNhc3RzL21lZGlhLzE1Mjk0MDg4NzY5MTYyODkvYWJjNTExM2ItOGFiMC00YmY1LTg2MTgtYmQ1NTc2NjhlMGQxL2VwLWY0NzM2ZmQ1LTNhNWUtNGY0My1iNWM2LThhY2Q2MWQxODI0Ni5tcDMiIGxlbmd0aD0iNTk3NDYyOCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjczYjY1NGU1LTE5ZmItNDFkYy1hM2NiLWRjNGNkZTFiZGU3MjwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zNzI8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuWwj+eMq+S4uuS7gOS5iOaAu+eIseedoeinie+8muWwj+eMjuaJi+imgeaUkuWKm+awlO+8jOaJk+ebueWSjOa3seedoeS4jeS4gOagt++8jOa4heaZqOWSjOWCjeaZmuacgOeyvuelnu+8jOedoeinieeahOaXtuWAmei/mOWcqOmVv+i6q+S9k+OAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuS4uuS7gOS5iOS8muS4i+mbqu+8nzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLkuLrku4DkuYjkvJrkuIvpm6rvvJrkupHph4znmoTlsI/msLTmu7Tlj5jlhrflj5jmiJDlha3op5LlsI/lhrDmmbbvvIzpo5jkuIvmnaXlsLHmmK/pm6rvvJvpm6roirHmsqHmnInkuKTniYfkuIDmoLfvvIzpm6rooqvlrZDov5jkvJrkv53miqTlsI/ojYnjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5GcmksIDE4IERlYyAyMDI2IDAwOjMxOjU5IEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8vbXVzZS5haS9wb2RjYXN0cy9tZWRpYS8xNTI5NDA4ODc2OTE2Mjg5L2FiYzUxMTNiLThhYjAtNGJmNS04NjE4LWJkNTU3NjY4ZTBkMS9lcC1iODdjNjgyNy01Mjg4LTRjYWQtODY0Mi1iOTg1YmExZGM0YzIubXAzIiBsZW5ndGg9IjU0ODU0MTIiIHR5cGU9ImF1ZGlvL21wZWciLz4KICAgICAgPGd1aWQgaXNQZXJtYUxpbms9ImZhbHNlIj40NDMyNDhhNi01NjU3LTQwMTktYTgzOC03MDEwYmY5NTcyODQ8L2d1aWQ+CiAgICAgIDxpdHVuZXM6ZHVyYXRpb24+MzQxPC9pdHVuZXM6ZHVyYXRpb24+CiAgICAgIDxpdHVuZXM6ZXBpc29kZVR5cGU+ZnVsbDwvaXR1bmVzOmVwaXNvZGVUeXBlPgogICAgICA8aXR1bmVzOmV4cGxpY2l0Pm5vPC9pdHVuZXM6ZXhwbGljaXQ+CiAgICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLkuLrku4DkuYjkvJrkuIvpm6rvvJrkupHph4znmoTlsI/msLTmu7Tlj5jlhrflj5jmiJDlha3op5LlsI/lhrDmmbbvvIzpo5jkuIvmnaXlsLHmmK/pm6rvvJvpm6roirHmsqHmnInkuKTniYfkuIDmoLfvvIzpm6rooqvlrZDov5jkvJrkv53miqTlsI/ojYnjgII8L2l0dW5lczpzdW1tYXJ5PgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT7lvanombnmmK/mgI7kuYjlh7rmnaXnmoTvvJ88L3RpdGxlPgogICAgICA8ZGVzY3JpcHRpb24+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5b2p6Jm55piv5oCO5LmI5Ye65p2l55qE77ya5aSq6Ziz5YWJ5piv5LiD56eN6aKc6Imy57uR5Zyo5LiA6LW377yM56m/6L+H6Zuo5ZCO55qE5bCP5rC05ru05bCx5YiG5byA5o6S5aW96Zif77yM5aSq6Ziz5Zyo6IOM5ZCO44CB6Zuo5Zyo5YmN6Z2i5omN6IO955yL5Yiw5b2p6Jm544CCQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgICAgPHB1YkRhdGU+VGh1LCAxNyBEZWMgMjAyNiAwMTozNjozOSBHTVQ8L3B1YkRhdGU+CiAgICAgIDxlbmNsb3N1cmUgdXJsPSJodHRwczovL211c2UuYWkvcG9kY2FzdHMvbWVkaWEvMTUyOTQwODg3NjkxNjI4OS9hYmM1MTEzYi04YWIwLTRiZjUtODYxOC1iZDU1NzY2OGUwZDEvZXAtNDc4NWE1OWQtZjRkMy00NmRmLWFmZjctZjViMDJmZjZhMmI0Lm1wMyIgbGVuZ3RoPSI2MTg4MTMyIiB0eXBlPSJhdWRpby9tcGVnIi8+CiAgICAgIDxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+MGMwNDZhN2ItZjNjNC00YWRmLTlmYzgtOGU4MGIyNDk3MjZkPC9ndWlkPgogICAgICA8aXR1bmVzOmR1cmF0aW9uPjM4NTwvaXR1bmVzOmR1cmF0aW9uPgogICAgICA8aXR1bmVzOmVwaXNvZGVUeXBlPmZ1bGw8L2l0dW5lczplcGlzb2RlVHlwZT4KICAgICAgPGl0dW5lczpleHBsaWNpdD5ubzwvaXR1bmVzOmV4cGxpY2l0PgogICAgICA8aXR1bmVzOnN1bW1hcnk+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5b2p6Jm55piv5oCO5LmI5Ye65p2l55qE77ya5aSq6Ziz5YWJ5piv5LiD56eN6aKc6Imy57uR5Zyo5LiA6LW377yM56m/6L+H6Zuo5ZCO55qE5bCP5rC05ru05bCx5YiG5byA5o6S5aW96Zif77yM5aSq6Ziz5Zyo6IOM5ZCO44CB6Zuo5Zyo5YmN6Z2i5omN6IO955yL5Yiw5b2p6Jm544CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+5LyB6bmF5Li65LuA5LmI5LiN5oCV5Ya377yfPC90aXRsZT4KICAgICAgPGRlc2NyaXB0aW9uPuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuS8gem5heS4uuS7gOS5iOS4jeaAleWGt++8muWOmuWOmueahOiEguiCquWDj+e+vee7kuacje+8jOWvhuWvhueahOe+veavm+WDj+eTpueJh++8jOiBquaYjueahOiEmuS8mueVmeS9j+eDremHj++8jOWwj+S8gem5heaMpOWcqOS4gOi1t+WPluaalu+8jOS8gem5heeIuOeIuOWcqOWGrOWkqemHjOWtteibi+OAgkFJIEdlbmVyYXRlZDwvZGVzY3JpcHRpb24+CiAgICAgIDxwdWJEYXRlPldlZCwgMTYgRGVjIDIwMjYgMDA6MzI6MDQgR01UPC9wdWJEYXRlPgogICAgICA8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9tdXNlLmFpL3BvZGNhc3RzL21lZGlhLzE1Mjk0MDg4NzY5MTYyODkvYWJjNTExM2ItOGFiMC00YmY1LTg2MTgtYmQ1NTc2NjhlMGQxL2VwLThhYjRiY2YwLTg5NzQtNGE5Zi1iOTgzLTYzYWU0OGYzOTY0YS5tcDMiIGxlbmd0aD0iNTY1MDE0OCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjdiMzBmMjJiLWQ2ZWItNDUwNS1hZjk1LTIyNzU3ZGEwN2Q1YTwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zNTE8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuS8gem5heS4uuS7gOS5iOS4jeaAleWGt++8muWOmuWOmueahOiEguiCquWDj+e+vee7kuacje+8jOWvhuWvhueahOe+veavm+WDj+eTpueJh++8jOiBquaYjueahOiEmuS8mueVmeS9j+eDremHj++8jOWwj+S8gem5heaMpOWcqOS4gOi1t+WPluaalu+8jOS8gem5heeIuOeIuOWcqOWGrOWkqemHjOWtteibi+OAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPueXheavkuWSjOe7huiPjOacieS7gOS5iOS4jeS4gOagt++8nzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLnl4Xmr5Llkoznu4boj4zmnInku4DkuYjkuI3kuIDmoLfvvJrnu4boj4zoh6rlt7HkvJrlkIPkuJzopb/kvJrplb/lpKfvvIznl4Xmr5LopoHpkrvov5vouqvkvZPph4zmiY3og73lpI3liLboh6rlt7HvvIzmtYHmhJ/lsLHmmK/nl4Xmr5LmhJ/lhpLvvIzlj5Hng6fmmK/ouqvkvZPph4znmoTlsI/ljavlo6vlnKjmiZPku5fjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5UdWUsIDE1IERlYyAyMDI2IDAwOjMyOjIzIEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8vbXVzZS5haS9wb2RjYXN0cy9tZWRpYS8xNTI5NDA4ODc2OTE2Mjg5L2FiYzUxMTNiLThhYjAtNGJmNS04NjE4LWJkNTU3NjY4ZTBkMS9lcC03ODFiZDc1MC00YzNmLTQzMDMtYjJmYy0xNGFmM2Y1MTM1M2EubXAzIiBsZW5ndGg9IjYyMzAzNzIiIHR5cGU9ImF1ZGlvL21wZWciLz4KICAgICAgPGd1aWQgaXNQZXJtYUxpbms9ImZhbHNlIj4yOWU3MjQwOS02ZDRkLTRjYzUtYThjMi1mNjJlNWJlOWJlZWQ8L2d1aWQ+CiAgICAgIDxpdHVuZXM6ZHVyYXRpb24+Mzg4PC9pdHVuZXM6ZHVyYXRpb24+CiAgICAgIDxpdHVuZXM6ZXBpc29kZVR5cGU+ZnVsbDwvaXR1bmVzOmVwaXNvZGVUeXBlPgogICAgICA8aXR1bmVzOmV4cGxpY2l0Pm5vPC9pdHVuZXM6ZXhwbGljaXQ+CiAgICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLnl4Xmr5Llkoznu4boj4zmnInku4DkuYjkuI3kuIDmoLfvvJrnu4boj4zoh6rlt7HkvJrlkIPkuJzopb/kvJrplb/lpKfvvIznl4Xmr5LopoHpkrvov5vouqvkvZPph4zmiY3og73lpI3liLboh6rlt7HvvIzmtYHmhJ/lsLHmmK/nl4Xmr5LmhJ/lhpLvvIzlj5Hng6fmmK/ouqvkvZPph4znmoTlsI/ljavlo6vlnKjmiZPku5fjgII8L2l0dW5lczpzdW1tYXJ5PgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT7msrPmtYHkuLrku4DkuYjlvK/lvK/mm7Lmm7LnmoTvvJ88L3RpdGxlPgogICAgICA8ZGVzY3JpcHRpb24+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5rKz5rWB5Li65LuA5LmI5byv5byv5puy5puy77ya5rC05Zac5qyi6LWw5pyA6L275p2+55qE6Lev77yM5bGx6YeM55u044CB5bmz5Y6f5byv77yM5aSW5L6n5Yay5Yi344CB5YaF5L6n5aCG5rKZ77yM5byv6LaK5Y+Y6LaK5aSn77yM5aSq5byv5LqG6L+Y5Lya55WZ5LiL5pyI5Lqu5LiA5qC355qE54mb6L2t5rmW44CCQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgICAgPHB1YkRhdGU+TW9uLCAxNCBEZWMgMjAyNiAwMDozMDo1NCBHTVQ8L3B1YkRhdGU+CiAgICAgIDxlbmNsb3N1cmUgdXJsPSJodHRwczovL211c2UuYWkvcG9kY2FzdHMvbWVkaWEvMTUyOTQwODg3NjkxNjI4OS9hYmM1MTEzYi04YWIwLTRiZjUtODYxOC1iZDU1NzY2OGUwZDEvZXAtY2QwNDY2MWEtMDMwNC00YTNhLTlhYjMtMWFhOWQ0ODRiYTFmLm1wMyIgbGVuZ3RoPSI2NDg1NTAyIiB0eXBlPSJhdWRpby9tcGVnIi8+CiAgICAgIDxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+M2EyYWI0MjctOTk0Mi00ZWQwLWIwNzYtM2ExYjczZGFkYjUzPC9ndWlkPgogICAgICA8aXR1bmVzOmR1cmF0aW9uPjQwNDwvaXR1bmVzOmR1cmF0aW9uPgogICAgICA8aXR1bmVzOmVwaXNvZGVUeXBlPmZ1bGw8L2l0dW5lczplcGlzb2RlVHlwZT4KICAgICAgPGl0dW5lczpleHBsaWNpdD5ubzwvaXR1bmVzOmV4cGxpY2l0PgogICAgICA8aXR1bmVzOnN1bW1hcnk+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5rKz5rWB5Li65LuA5LmI5byv5byv5puy5puy77ya5rC05Zac5qyi6LWw5pyA6L275p2+55qE6Lev77yM5bGx6YeM55u044CB5bmz5Y6f5byv77yM5aSW5L6n5Yay5Yi344CB5YaF5L6n5aCG5rKZ77yM5byv6LaK5Y+Y6LaK5aSn77yM5aSq5byv5LqG6L+Y5Lya55WZ5LiL5pyI5Lqu5LiA5qC355qE54mb6L2t5rmW44CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+6JqC6JqB5aS05LiK5Li65LuA5LmI5Lya6ZW/5Ye65bCP6JiR6I+H77yfPC90aXRsZT4KICAgICAgPGRlc2NyaXB0aW9uPuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuiaguiageWktOS4iuS4uuS7gOS5iOS8mumVv+WHuuWwj+iYkeiPh++8muiageeUn+iZq+iNieWDj+eBsOWwmOS4gOagt+Wwj+eahOenjeWtkOiQveWcqOiaguiagei6q+S4iu+8jOiaguiageeIrOWIsOmrmOWkhOWSrOS9j+WPtuWtkO+8jOWwj+iYkeiPh+S7juWktOmhtumVv+WHuuadpe+8jOWDj+WGrOiZq+Wkj+iNieeahOS6suaImuOAgkFJIEdlbmVyYXRlZDwvZGVzY3JpcHRpb24+CiAgICAgIDxwdWJEYXRlPlN1biwgMTMgRGVjIDIwMjYgMDA6MzA6MjcgR01UPC9wdWJEYXRlPgogICAgICA8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9tdXNlLmFpL3BvZGNhc3RzL21lZGlhLzE1Mjk0MDg4NzY5MTYyODkvYWJjNTExM2ItOGFiMC00YmY1LTg2MTgtYmQ1NTc2NjhlMGQxL2VwLTkxMDI2MmIwLTk2YzctNDE4Yy1hNjM4LThjNmFiOTIyYWU2Zi5tcDMiIGxlbmd0aD0iNTM3MTEzNCIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPmY1MDE4MDIzLTU5YWEtNDE4YS1iOTE0LWZjOWEwNTVhYmU2ODwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj4zMzQ8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuiaguiageWktOS4iuS4uuS7gOS5iOS8mumVv+WHuuWwj+iYkeiPh++8muiageeUn+iZq+iNieWDj+eBsOWwmOS4gOagt+Wwj+eahOenjeWtkOiQveWcqOiaguiagei6q+S4iu+8jOiaguiageeIrOWIsOmrmOWkhOWSrOS9j+WPtuWtkO+8jOWwj+iYkeiPh+S7juWktOmhtumVv+WHuuadpe+8jOWDj+WGrOiZq+Wkj+iNieeahOS6suaImuOAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuaBkOm+meS4uuS7gOS5iOeBree7neS6hjwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLmgZDpvpnkuLrku4DkuYjkuI3op4HkuobvvJrlpKfnn7PlpLTmkp7lnLDnkIPvvIzngbDlsJjmjKHkvY/lpKrpmLPvvIzmpI3nianplb/kuI3lpb3vvIzmgZDpvpnmib7kuI3liLDlkIPnmoTvvJvlsI/puJ/mmK/mgZDpvpnnmoTkurLmiJrjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5TYXQsIDEyIERlYyAyMDI2IDAwOjMwOjM4IEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8vbXVzZS5haS9wb2RjYXN0cy9tZWRpYS8xNTI5NDA4ODc2OTE2Mjg5L2FiYzUxMTNiLThhYjAtNGJmNS04NjE4LWJkNTU3NjY4ZTBkMS9lcC0yOTU3MjQ4Yy1lMjM0LTQwOTUtODk4Yi0zOGMyMGZiN2U1MWYubXAzIiBsZW5ndGg9IjYyNTAxMTAiIHR5cGU9ImF1ZGlvL21wZWciLz4KICAgICAgPGd1aWQgaXNQZXJtYUxpbms9ImZhbHNlIj4xYjU5ZGIwMi0xMGZkLTQ5NTYtYWVhOC04M2YxYzBmYjllNGI8L2d1aWQ+CiAgICAgIDxpdHVuZXM6ZHVyYXRpb24+Mzg5PC9pdHVuZXM6ZHVyYXRpb24+CiAgICAgIDxpdHVuZXM6ZXBpc29kZVR5cGU+ZnVsbDwvaXR1bmVzOmVwaXNvZGVUeXBlPgogICAgICA8aXR1bmVzOmV4cGxpY2l0Pm5vPC9pdHVuZXM6ZXhwbGljaXQ+CiAgICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLmgZDpvpnkuLrku4DkuYjkuI3op4HkuobvvJrlpKfnn7PlpLTmkp7lnLDnkIPvvIzngbDlsJjmjKHkvY/lpKrpmLPvvIzmpI3nianplb/kuI3lpb3vvIzmgZDpvpnmib7kuI3liLDlkIPnmoTvvJvlsI/puJ/mmK/mgZDpvpnnmoTkurLmiJrjgII8L2l0dW5lczpzdW1tYXJ5PgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT7kuLrku4DkuYjlpKnmmK/ok53nmoQ8L3RpdGxlPgogICAgICA8ZGVzY3JpcHRpb24+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5aSp5Li65LuA5LmI5piv6JOd6JOd55qE77ya5aSq6Ziz5YWJ5piv5b2p6Imy55qE77yM56m65rCU6YeM55qE5bCP6aKX57KS5oqK6JOd5YWJ5by55b6X5Yiw5aSE6YO95piv77yM55m95LqR5Li65LuA5LmI5piv55m955qE77yM5YKN5pma55qE5aSp5Li65LuA5LmI5piv57qi55qE44CCQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgICAgPHB1YkRhdGU+RnJpLCAxMSBEZWMgMjAyNiAwMDozMzowNCBHTVQ8L3B1YkRhdGU+CiAgICAgIDxlbmNsb3N1cmUgdXJsPSJodHRwczovL211c2UuYWkvcG9kY2FzdHMvbWVkaWEvMTUyOTQwODg3NjkxNjI4OS9hYmM1MTEzYi04YWIwLTRiZjUtODYxOC1iZDU1NzY2OGUwZDEvZXAtM2U2YjQ3MDQtN2MwMS00OTIwLTg2NDItZmRhNGZlMmU0YmQ0Lm1wMyIgbGVuZ3RoPSI2NDgwODk0IiB0eXBlPSJhdWRpby9tcGVnIi8+CiAgICAgIDxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+OGZlZTRlNDAtZTVlMC00ZDZkLThlZGItN2JhMmRlZDlkZGIyPC9ndWlkPgogICAgICA8aXR1bmVzOmR1cmF0aW9uPjQwMzwvaXR1bmVzOmR1cmF0aW9uPgogICAgICA8aXR1bmVzOmVwaXNvZGVUeXBlPmZ1bGw8L2l0dW5lczplcGlzb2RlVHlwZT4KICAgICAgPGl0dW5lczpleHBsaWNpdD5ubzwvaXR1bmVzOmV4cGxpY2l0PgogICAgICA8aXR1bmVzOnN1bW1hcnk+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5aSp5Li65LuA5LmI5piv6JOd6JOd55qE77ya5aSq6Ziz5YWJ5piv5b2p6Imy55qE77yM56m65rCU6YeM55qE5bCP6aKX57KS5oqK6JOd5YWJ5by55b6X5Yiw5aSE6YO95piv77yM55m95LqR5Li65LuA5LmI5piv55m955qE77yM5YKN5pma55qE5aSp5Li65LuA5LmI5piv57qi55qE44CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICA8dGl0bGU+5Lq65Li65LuA5LmI5rS75b6X6LaK5LmF77yM5bm06b6E6LaK5aSn77yfPC90aXRsZT4KICAgICAgPGRlc2NyaXB0aW9uPuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuW5tOm+hOaYr+aAjuS5iOaVsOWHuuadpeeahO+8mueUn+aXpeOAgeW5tOi9ruWSjOWbm+Wto++8jOavj+mVv+S4gOWygeWwseWkmuS8muS4gOagt+acrOmihu+8jOW5tOm+hOi2iuWkp+efpemBk+eahOi2iuWkmuOAgkFJIEdlbmVyYXRlZDwvZGVzY3JpcHRpb24+CiAgICAgIDxwdWJEYXRlPlRodSwgMTAgRGVjIDIwMjYgMDA6MzU6MzQgR01UPC9wdWJEYXRlPgogICAgICA8ZW5jbG9zdXJlIHVybD0iaHR0cHM6Ly9tdXNlLmFpL3BvZGNhc3RzL21lZGlhLzE1Mjk0MDg4NzY5MTYyODkvYWJjNTExM2ItOGFiMC00YmY1LTg2MTgtYmQ1NTc2NjhlMGQxL2VwLTA4M2JjMDQ0LTRlMDUtNDU4OC1hOTc1LThmMjc1ZDhhMjBiZi5tcDMiIGxlbmd0aD0iNjUyNTgyMiIgdHlwZT0iYXVkaW8vbXBlZyIvPgogICAgICA8Z3VpZCBpc1Blcm1hTGluaz0iZmFsc2UiPjRlMjhjZjI3LTYyYmItNDk4Zi05YTQ3LWFjMzcyZWE4NDU4ZjwvZ3VpZD4KICAgICAgPGl0dW5lczpkdXJhdGlvbj40MDY8L2l0dW5lczpkdXJhdGlvbj4KICAgICAgPGl0dW5lczplcGlzb2RlVHlwZT5mdWxsPC9pdHVuZXM6ZXBpc29kZVR5cGU+CiAgICAgIDxpdHVuZXM6ZXhwbGljaXQ+bm88L2l0dW5lczpleHBsaWNpdD4KICAgICAgPGl0dW5lczpzdW1tYXJ5PuWwj+aFleWSjOS5kOS5kOe7meeRtueRtuiusuW5tOm+hOaYr+aAjuS5iOaVsOWHuuadpeeahO+8mueUn+aXpeOAgeW5tOi9ruWSjOWbm+Wto++8jOavj+mVv+S4gOWygeWwseWkmuS8muS4gOagt+acrOmihu+8jOW5tOm+hOi2iuWkp+efpemBk+eahOi2iuWkmuOAgjwvaXR1bmVzOnN1bW1hcnk+CiAgICA8L2l0ZW0+CiAgICA8aXRlbT4KICAgICAgPHRpdGxlPuiKseS4uuS7gOS5iOi2iuW8gOi2iuWkp++8nzwvdGl0bGU+CiAgICAgIDxkZXNjcmlwdGlvbj7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLoirHkuLrku4DkuYjotorlvIDotorlpKfvvJroirHoi57lg4/lkIjotbfmnaXnmoTlsI/pm6jkvJ7vvIzoirHnk6Pllp3msLTog4DlpKfjgIHlg4/miYflrZDkuIDmoLflsZXlvIDvvIzlkLjlvJXlsI/onJzonILkvKDoirHnsonnu5Plh7rnp43lrZDjgIJBSSBHZW5lcmF0ZWQ8L2Rlc2NyaXB0aW9uPgogICAgICA8cHViRGF0ZT5XZWQsIDA5IERlYyAyMDI2IDAwOjMxOjI4IEdNVDwvcHViRGF0ZT4KICAgICAgPGVuY2xvc3VyZSB1cmw9Imh0dHBzOi8vbXVzZS5haS9wb2RjYXN0cy9tZWRpYS8xNTI5NDA4ODc2OTE2Mjg5L2FiYzUxMTNiLThhYjAtNGJmNS04NjE4LWJkNTU3NjY4ZTBkMS9lcC05NjEyNWY5Mi1mZWNiLTQxZTgtODg2YS03NDM5NDA2MDMyZTcubXAzIiBsZW5ndGg9IjU3MTA1OTAiIHR5cGU9ImF1ZGlvL21wZWciLz4KICAgICAgPGd1aWQgaXNQZXJtYUxpbms9ImZhbHNlIj44MTEzNzU3OC1iYjc3LTQxOGMtODU0My00ZjIzYTM4MjYxMDE8L2d1aWQ+CiAgICAgIDxpdHVuZXM6ZHVyYXRpb24+MzU1PC9pdHVuZXM6ZHVyYXRpb24+CiAgICAgIDxpdHVuZXM6ZXBpc29kZVR5cGU+ZnVsbDwvaXR1bmVzOmVwaXNvZGVUeXBlPgogICAgICA8aXR1bmVzOmV4cGxpY2l0Pm5vPC9pdHVuZXM6ZXhwbGljaXQ+CiAgICAgIDxpdHVuZXM6c3VtbWFyeT7lsI/mhZXlkozkuZDkuZDnu5nnkbbnkbborrLoirHkuLrku4DkuYjotorlvIDotorlpKfvvJroirHoi57lg4/lkIjotbfmnaXnmoTlsI/pm6jkvJ7vvIzoirHnk6Pllp3msLTog4DlpKfjgIHlg4/miYflrZDkuIDmoLflsZXlvIDvvIzlkLjlvJXlsI/onJzonILkvKDoirHnsonnu5Plh7rnp43lrZDjgII8L2l0dW5lczpzdW1tYXJ5PgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgIDx0aXRsZT7kuLrku4DkuYjmnIjkuq7kvJrlj5jlvaLnirY8L3RpdGxlPgogICAgICA8ZGVzY3JpcHRpb24+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5pyI5Lqu5Li65LuA5LmI5LiA5Lya5YS/5ZyG5LiA5Lya5YS/5byv77yM55So5qmZ5a2Q5ZKM5omL55S1562S55qE5q+U5Za76K6y5pyI55u45Y+Y5YyW44CCQUkgR2VuZXJhdGVkPC9kZXNjcmlwdGlvbj4KICAgICAgPHB1YkRhdGU+VHVlLCAwOCBEZWMgMjAyNiAwMTowMzo1OSBHTVQ8L3B1YkRhdGU+CiAgICAgIDxlbmNsb3N1cmUgdXJsPSJodHRwczovL211c2UuYWkvcG9kY2FzdHMvbWVkaWEvMTUyOTQwODg3NjkxNjI4OS9hYmM1MTEzYi04YWIwLTRiZjUtODYxOC1iZDU1NzY2OGUwZDEvZXAtMDkwYTc5NjEtYzQyNy00MTg3LWExYWEtMjZkYmIyZTJhNWNkLm1wMyIgbGVuZ3RoPSI1NDQ2NzgyIiB0eXBlPSJhdWRpby9tcGVnIi8+CiAgICAgIDxndWlkIGlzUGVybWFMaW5rPSJmYWxzZSI+OWYzNzFkNmUtNDRjYi00NDc4LThmNjEtMGFhMzAzNTJkZmFkPC9ndWlkPgogICAgICA8aXR1bmVzOmR1cmF0aW9uPjMzOTwvaXR1bmVzOmR1cmF0aW9uPgogICAgICA8aXR1bmVzOmVwaXNvZGVUeXBlPmZ1bGw8L2l0dW5lczplcGlzb2RlVHlwZT4KICAgICAgPGl0dW5lczpleHBsaWNpdD5ubzwvaXR1bmVzOmV4cGxpY2l0PgogICAgICA8aXR1bmVzOnN1bW1hcnk+5bCP5oWV5ZKM5LmQ5LmQ57uZ55G255G26K6y5pyI5Lqu5Li65LuA5LmI5LiA5Lya5YS/5ZyG5LiA5Lya5YS/5byv77yM55So5qmZ5a2Q5ZKM5omL55S1562S55qE5q+U5Za76K6y5pyI55u45Y+Y5YyW44CCPC9pdHVuZXM6c3VtbWFyeT4KICAgIDwvaXRlbT4KICA8L2NoYW5uZWw+CjwvcnNzPgo=
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>瑶瑶的好奇时间</title>
+    <link>https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/</link>
+    <atom:link href="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
+    <language>zh-CN</language>
+    <copyright>© 2026 瑶瑶的好奇时间</copyright>
+    <lastBuildDate>Sat, 26 Dec 2026 00:31:59 GMT</lastBuildDate>
+    <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
+    <itunes:author>小慕和乐乐</itunes:author>
+    <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>小慕和乐乐</itunes:name>
+      <itunes:email>15726020726@163.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://raw.githubusercontent.com/yaoyao-haoqi/yaoyao-podcast-feed/main/cover.png"/>
+    <image>
+      <title>瑶瑶的好奇时间</title>
+      <link>https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/</link>
+      <url>https://raw.githubusercontent.com/yaoyao-haoqi/yaoyao-podcast-feed/main/cover.png</url>
+    </image>
+    <itunes:category text="Kids &amp; Family">
+      <itunes:category text="Education"/>
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么会有白天和黑夜</title>
+      <description>小慕和乐乐给瑶瑶讲为什么会有白天和黑夜：地球像转椅一样自己转圈圈，转到对着太阳的一边是白天，背对太阳的一边是黑夜；冬天白天短、夏天白天长，是因为地球歪着身子在转。AI Generated</description>
+      <pubDate>Sat, 26 Dec 2026 00:31:59 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-2475f567-1097-4376-a667-fa960f51bd01.mp3" length="5691620" type="audio/mpeg"/>
+      <guid isPermaLink="false">7f471cdf-1300-4e38-b49f-b691c9bcd2df</guid>
+      <itunes:duration>354</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么会有白天和黑夜：地球像转椅一样自己转圈圈，转到对着太阳的一边是白天，背对太阳的一边是黑夜；冬天白天短、夏天白天长，是因为地球歪着身子在转。</itunes:summary>
+    </item>
+    <item>
+      <title>圣诞老人是怎么把礼物送到每家的</title>
+      <description>圣诞节特别期：小慕和乐乐给瑶瑶讲圣诞老人是怎么把礼物送到每一家的——驯鹿雪橇、烟囱和袜子，真正准备礼物的是家里人，谁愿意给别人准备惊喜，谁就是圣诞老人。AI Generated</description>
+      <pubDate>Fri, 25 Dec 2026 00:32:15 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-f9855288-d292-437a-963b-449785e2235b.mp3" length="4571108" type="audio/mpeg"/>
+      <guid isPermaLink="false">300aac7b-f617-4793-a361-1f1af72d5016</guid>
+      <itunes:duration>284</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>圣诞节特别期：小慕和乐乐给瑶瑶讲圣诞老人是怎么把礼物送到每一家的——驯鹿雪橇、烟囱和袜子，真正准备礼物的是家里人，谁愿意给别人准备惊喜，谁就是圣诞老人。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么小朋友有爸爸妈妈</title>
+      <description>小慕和乐乐给瑶瑶讲为什么小朋友有爸爸妈妈：每个人都先是别人的孩子，长大了又变成别人的爸爸妈妈，一代一代像大树、像套娃、像接力跑一样传下去；开头和结尾是瑶瑶自己录的声音。AI Generated</description>
+      <pubDate>Thu, 24 Dec 2026 00:30:42 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-aea41186-2026-12-24.mp3" length="4372284" type="audio/mpeg"/>
+      <guid isPermaLink="false">145ae0e5-8498-40e2-9626-657505d847c8</guid>
+      <itunes:duration>320</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么小朋友有爸爸妈妈：每个人都先是别人的孩子，长大了又变成别人的爸爸妈妈，一代一代像大树、像套娃、像接力跑一样传下去；开头和结尾是瑶瑶自己录的声音。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么小狗狗和小猫猫有毛</title>
+      <description>小慕和乐乐给瑶瑶讲为什么小狗狗和小猫猫有毛：毛是它们穿在身上的衣服、被子和小雨伞，能保暖、能挡雨、能保护皮肤，还会换毛、能帮它们藏起来；开头、中间和结尾是瑶瑶自己录的声音。AI Generated</description>
+      <pubDate>Wed, 23 Dec 2026 00:35:25 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-d1d26483-2026-12-23.mp3" length="4344527" type="audio/mpeg"/>
+      <guid isPermaLink="false">ef103106-1f5f-40c7-8541-f79fa01effd7</guid>
+      <itunes:duration>303</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么小狗狗和小猫猫有毛：毛是它们穿在身上的衣服、被子和小雨伞，能保暖、能挡雨、能保护皮肤，还会换毛、能帮它们藏起来；开头、中间和结尾是瑶瑶自己录的声音。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么飞机飞过去的时候有条白线</title>
+      <description>小慕和乐乐给瑶瑶讲飞机飞过去为什么会留下一条白线：发动机呼出的热气遇到高空的冷空气，变成小水珠和小冰晶，就画出了一条白云；开头、中间和结尾是瑶瑶自己录的声音。AI Generated</description>
+      <pubDate>Tue, 22 Dec 2026 00:35:45 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-c3e14f82-2026-12-22.mp3" length="5672168" type="audio/mpeg"/>
+      <guid isPermaLink="false">56d4a329-b83a-4d82-81ce-f453e347afc4</guid>
+      <itunes:duration>354</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲飞机飞过去为什么会留下一条白线：发动机呼出的热气遇到高空的冷空气，变成小水珠和小冰晶，就画出了一条白云；开头、中间和结尾是瑶瑶自己录的声音。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么房子外面比较冷，房子里面就那么暖和</title>
+      <description>小慕和乐乐给瑶瑶讲为什么屋里比屋外暖和：房子像一件大棉袄，也像一个大保温杯，墙和窗户挡住外面的冷空气，留住屋里的暖气；开头是瑶瑶自己录的问题。AI Generated</description>
+      <pubDate>Mon, 21 Dec 2026 00:32:42 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-f810ce8e-2026-12-21.mp3" length="4363495" type="audio/mpeg"/>
+      <guid isPermaLink="false">8d994636-3d29-44f5-aeb7-10deeab6a8e5</guid>
+      <itunes:duration>323</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么屋里比屋外暖和：房子像一件大棉袄，也像一个大保温杯，墙和窗户挡住外面的冷空气，留住屋里的暖气；开头是瑶瑶自己录的问题。</itunes:summary>
+    </item>
+    <item>
+      <title>小蜜蜂怎么找到回家的路</title>
+      <description>小慕和乐乐给瑶瑶讲小蜜蜂怎么找到回家的路：看太阳认方向，跳八字舞报信，记住路上的味道和样子；开头、中间和结尾是瑶瑶自己录的声音，其余部分由 AI 生成。AI Generated</description>
+      <pubDate>Sun, 20 Dec 2026 00:37:04 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-9d919a64-2026-12-20.mp3" length="5031436" type="audio/mpeg"/>
+      <guid isPermaLink="false">433288e3-d487-4bb7-a3ff-006d7df6acbb</guid>
+      <itunes:duration>314</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲小蜜蜂怎么找到回家的路：看太阳认方向，跳八字舞报信，记住路上的味道和样子；开头、中间和结尾是瑶瑶自己录的声音，其余部分由 AI 生成。</itunes:summary>
+    </item>
+    <item>
+      <title>小猫为什么总爱睡觉？</title>
+      <description>小慕和乐乐给瑶瑶讲小猫为什么总爱睡觉：小猎手要攒力气，打盹和深睡不一样，清晨和傍晚最精神，睡觉的时候还在长身体。AI Generated</description>
+      <pubDate>Sat, 19 Dec 2026 00:33:29 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-f4736fd5-3a5e-4f43-b5c6-8acd61d18246.mp3" length="5974628" type="audio/mpeg"/>
+      <guid isPermaLink="false">73b654e5-19fb-41dc-a3cb-dc4cde1bde72</guid>
+      <itunes:duration>372</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲小猫为什么总爱睡觉：小猎手要攒力气，打盹和深睡不一样，清晨和傍晚最精神，睡觉的时候还在长身体。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么会下雪？</title>
+      <description>小慕和乐乐给瑶瑶讲为什么会下雪：云里的小水滴变冷变成六角小冰晶，飘下来就是雪；雪花没有两片一样，雪被子还会保护小草。AI Generated</description>
+      <pubDate>Fri, 18 Dec 2026 00:31:59 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-b87c6827-5288-4cad-8642-b985ba1dc4c2.mp3" length="5485412" type="audio/mpeg"/>
+      <guid isPermaLink="false">443248a6-5657-4019-a838-7010bf957284</guid>
+      <itunes:duration>341</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么会下雪：云里的小水滴变冷变成六角小冰晶，飘下来就是雪；雪花没有两片一样，雪被子还会保护小草。</itunes:summary>
+    </item>
+    <item>
+      <title>彩虹是怎么出来的？</title>
+      <description>小慕和乐乐给瑶瑶讲彩虹是怎么出来的：太阳光是七种颜色绑在一起，穿过雨后的小水滴就分开排好队，太阳在背后、雨在前面才能看到彩虹。AI Generated</description>
+      <pubDate>Thu, 17 Dec 2026 01:36:39 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-4785a59d-f4d3-46df-aff7-f5b02ff6a2b4.mp3" length="6188132" type="audio/mpeg"/>
+      <guid isPermaLink="false">0c046a7b-f3c4-4adf-9fc8-8e80b249726d</guid>
+      <itunes:duration>385</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲彩虹是怎么出来的：太阳光是七种颜色绑在一起，穿过雨后的小水滴就分开排好队，太阳在背后、雨在前面才能看到彩虹。</itunes:summary>
+    </item>
+    <item>
+      <title>企鹅为什么不怕冷？</title>
+      <description>小慕和乐乐给瑶瑶讲企鹅为什么不怕冷：厚厚的脂肪像羽绒服，密密的羽毛像瓦片，聪明的脚会留住热量，小企鹅挤在一起取暖，企鹅爸爸在冬天里孵蛋。AI Generated</description>
+      <pubDate>Wed, 16 Dec 2026 00:32:04 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-8ab4bcf0-8974-4a9f-b983-63ae48f3964a.mp3" length="5650148" type="audio/mpeg"/>
+      <guid isPermaLink="false">7b30f22b-d6eb-4505-af95-22757da07d5a</guid>
+      <itunes:duration>351</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲企鹅为什么不怕冷：厚厚的脂肪像羽绒服，密密的羽毛像瓦片，聪明的脚会留住热量，小企鹅挤在一起取暖，企鹅爸爸在冬天里孵蛋。</itunes:summary>
+    </item>
+    <item>
+      <title>病毒和细菌有什么不一样？</title>
+      <description>小慕和乐乐给瑶瑶讲病毒和细菌有什么不一样：细菌自己会吃东西会长大，病毒要钻进身体里才能复制自己，流感就是病毒感冒，发烧是身体里的小卫士在打仗。AI Generated</description>
+      <pubDate>Tue, 15 Dec 2026 00:32:23 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-781bd750-4c3f-4303-b2fc-14af3f51353a.mp3" length="6230372" type="audio/mpeg"/>
+      <guid isPermaLink="false">29e72409-6d4d-4cc5-a8c2-f62e5be9beed</guid>
+      <itunes:duration>388</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲病毒和细菌有什么不一样：细菌自己会吃东西会长大，病毒要钻进身体里才能复制自己，流感就是病毒感冒，发烧是身体里的小卫士在打仗。</itunes:summary>
+    </item>
+    <item>
+      <title>河流为什么弯弯曲曲的？</title>
+      <description>小慕和乐乐给瑶瑶讲河流为什么弯弯曲曲：水喜欢走最轻松的路，山里直、平原弯，外侧冲刷、内侧堆沙，弯越变越大，太弯了还会留下月亮一样的牛轭湖。AI Generated</description>
+      <pubDate>Mon, 14 Dec 2026 00:30:54 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-cd04661a-0304-4a3a-9ab3-1aa9d484ba1f.mp3" length="6485502" type="audio/mpeg"/>
+      <guid isPermaLink="false">3a2ab427-9942-4ed0-b076-3a1b73dadb53</guid>
+      <itunes:duration>404</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲河流为什么弯弯曲曲：水喜欢走最轻松的路，山里直、平原弯，外侧冲刷、内侧堆沙，弯越变越大，太弯了还会留下月亮一样的牛轭湖。</itunes:summary>
+    </item>
+    <item>
+      <title>蚂蚁头上为什么会长出小蘑菇？</title>
+      <description>小慕和乐乐给瑶瑶讲蚂蚁头上为什么会长出小蘑菇：蚁生虫草像灰尘一样小的种子落在蚂蚁身上，蚂蚁爬到高处咬住叶子，小蘑菇从头顶长出来，像冬虫夏草的亲戚。AI Generated</description>
+      <pubDate>Sun, 13 Dec 2026 00:30:27 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-910262b0-96c7-418c-a638-8c6ab922ae6f.mp3" length="5371134" type="audio/mpeg"/>
+      <guid isPermaLink="false">f5018023-59aa-418a-b914-fc9a055abe68</guid>
+      <itunes:duration>334</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲蚂蚁头上为什么会长出小蘑菇：蚁生虫草像灰尘一样小的种子落在蚂蚁身上，蚂蚁爬到高处咬住叶子，小蘑菇从头顶长出来，像冬虫夏草的亲戚。</itunes:summary>
+    </item>
+    <item>
+      <title>恐龙为什么灭绝了</title>
+      <description>小慕和乐乐给瑶瑶讲恐龙为什么不见了：大石头撞地球，灰尘挡住太阳，植物长不好，恐龙找不到吃的；小鸟是恐龙的亲戚。AI Generated</description>
+      <pubDate>Sat, 12 Dec 2026 00:30:38 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-2957248c-e234-4095-898b-38c20fb7e51f.mp3" length="6250110" type="audio/mpeg"/>
+      <guid isPermaLink="false">1b59db02-10fd-4956-aea8-83f1c0fb9e4b</guid>
+      <itunes:duration>389</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲恐龙为什么不见了：大石头撞地球，灰尘挡住太阳，植物长不好，恐龙找不到吃的；小鸟是恐龙的亲戚。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么天是蓝的</title>
+      <description>小慕和乐乐给瑶瑶讲天为什么是蓝蓝的：太阳光是彩色的，空气里的小颗粒把蓝光弹得到处都是，白云为什么是白的，傍晚的天为什么是红的。AI Generated</description>
+      <pubDate>Fri, 11 Dec 2026 00:33:04 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-3e6b4704-7c01-4920-8642-fda4fe2e4bd4.mp3" length="6480894" type="audio/mpeg"/>
+      <guid isPermaLink="false">8fee4e40-e5e0-4d6d-8edb-7ba2ded9ddb2</guid>
+      <itunes:duration>403</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲天为什么是蓝蓝的：太阳光是彩色的，空气里的小颗粒把蓝光弹得到处都是，白云为什么是白的，傍晚的天为什么是红的。</itunes:summary>
+    </item>
+    <item>
+      <title>人为什么活得越久，年龄越大？</title>
+      <description>小慕和乐乐给瑶瑶讲年龄是怎么数出来的：生日、年轮和四季，每长一岁就多会一样本领，年龄越大知道的越多。AI Generated</description>
+      <pubDate>Thu, 10 Dec 2026 00:35:34 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-083bc044-4e05-4588-a975-8f275d8a20bf.mp3" length="6525822" type="audio/mpeg"/>
+      <guid isPermaLink="false">4e28cf27-62bb-498f-9a47-ac372ea8458f</guid>
+      <itunes:duration>406</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲年龄是怎么数出来的：生日、年轮和四季，每长一岁就多会一样本领，年龄越大知道的越多。</itunes:summary>
+    </item>
+    <item>
+      <title>花为什么越开越大？</title>
+      <description>小慕和乐乐给瑶瑶讲花为什么越开越大：花苞像合起来的小雨伞，花瓣喝水胀大、像扇子一样展开，吸引小蜜蜂传花粉结出种子。AI Generated</description>
+      <pubDate>Wed, 09 Dec 2026 00:31:28 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-96125f92-fecb-41e8-886a-7439406032e7.mp3" length="5710590" type="audio/mpeg"/>
+      <guid isPermaLink="false">81137578-bb77-418c-8543-4f23a3826101</guid>
+      <itunes:duration>355</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲花为什么越开越大：花苞像合起来的小雨伞，花瓣喝水胀大、像扇子一样展开，吸引小蜜蜂传花粉结出种子。</itunes:summary>
+    </item>
+    <item>
+      <title>为什么月亮会变形状</title>
+      <description>小慕和乐乐给瑶瑶讲月亮为什么一会儿圆一会儿弯，用橙子和手电筒的比喻讲月相变化。AI Generated</description>
+      <pubDate>Tue, 08 Dec 2026 01:03:59 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-090a7961-c427-4187-a1aa-26dbb2e2a5cd.mp3" length="5446782" type="audio/mpeg"/>
+      <guid isPermaLink="false">9f371d6e-44cb-4478-8f61-0aa30352dfad</guid>
+      <itunes:duration>339</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲月亮为什么一会儿圆一会儿弯，用橙子和手电筒的比喻讲月相变化。</itunes:summary>
+    </item>
+  </channel>
+</rss>
