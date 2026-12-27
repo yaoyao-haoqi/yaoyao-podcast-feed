@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 00:31:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:34:40 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么星星会眨眼睛</title>
+      <description>小慕和乐乐给瑶瑶讲星星为什么一闪一闪：星星自己不眨眼睛，是流动的空气让星光一会儿多一会儿少，行星几乎不眨眼睛，冬天的星星更亮。AI Generated</description>
+      <pubDate>Sun, 27 Dec 2026 00:34:40 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-39f27a9d-de6f-4211-a180-9818e89c16fe.mp3" length="6649700" type="audio/mpeg"/>
+      <guid isPermaLink="false">fbd94c89-59fe-462f-9ed6-c3b82661352c</guid>
+      <itunes:duration>414</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲星星为什么一闪一闪：星星自己不眨眼睛，是流动的空气让星光一会儿多一会儿少，行星几乎不眨眼睛，冬天的星星更亮。</itunes:summary>
+    </item>
     <item>
       <title>为什么会有白天和黑夜</title>
       <description>小慕和乐乐给瑶瑶讲为什么会有白天和黑夜：地球像转椅一样自己转圈圈，转到对着太阳的一边是白天，背对太阳的一边是黑夜；冬天白天短、夏天白天长，是因为地球歪着身子在转。AI Generated</description>
