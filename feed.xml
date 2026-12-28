@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 00:34:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:33:44 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么海水是咸的</title>
+      <description>小慕和乐乐给瑶瑶讲海水为什么是咸的：小河把石头里的盐送进大海，太阳把水晒走了，盐却留了下来，还有盐田晒盐的小秘密。AI Generated</description>
+      <pubDate>Mon, 28 Dec 2026 00:33:44 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-4b677439-0754-41e5-ac9b-ab8ff872c3c9.mp3" length="6197348" type="audio/mpeg"/>
+      <guid isPermaLink="false">73fd0841-7989-4968-8525-8286714cbef2</guid>
+      <itunes:duration>386</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲海水为什么是咸的：小河把石头里的盐送进大海，太阳把水晒走了，盐却留了下来，还有盐田晒盐的小秘密。</itunes:summary>
+    </item>
     <item>
       <title>为什么星星会眨眼睛</title>
       <description>小慕和乐乐给瑶瑶讲星星为什么一闪一闪：星星自己不眨眼睛，是流动的空气让星光一会儿多一会儿少，行星几乎不眨眼睛，冬天的星星更亮。AI Generated</description>
