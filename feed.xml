@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 00:33:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:33:40 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>大海为什么是蓝蓝的</title>
+      <description>小慕和乐乐给瑶瑶讲大海为什么是蓝蓝的：阳光里藏着彩虹，海水把蓝光留下来弹回我们的眼睛，水越深蓝色越明显，阴天和傍晚大海还会跟着天空变颜色。AI Generated</description>
+      <pubDate>Tue, 29 Dec 2026 00:33:40 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-a092f3d0-d6f0-45df-81a6-cfd780b4c397.mp3" length="6097508" type="audio/mpeg"/>
+      <guid isPermaLink="false">30f72d31-f6c6-4fda-8153-65a175453dad</guid>
+      <itunes:duration>379</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲大海为什么是蓝蓝的：阳光里藏着彩虹，海水把蓝光留下来弹回我们的眼睛，水越深蓝色越明显，阴天和傍晚大海还会跟着天空变颜色。</itunes:summary>
+    </item>
     <item>
       <title>为什么海水是咸的</title>
       <description>小慕和乐乐给瑶瑶讲海水为什么是咸的：小河把石头里的盐送进大海，太阳把水晒走了，盐却留了下来，还有盐田晒盐的小秘密。AI Generated</description>
