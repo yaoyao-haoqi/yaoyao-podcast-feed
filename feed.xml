@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 00:33:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:34:28 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么会有地球</title>
+      <description>瑶瑶自己录的开场提问、中间一句和结尾拜拜，和小慕、乐乐一起讲地球是怎么来的，为什么只有地球上有我们。AI Generated</description>
+      <pubDate>Wed, 30 Dec 2026 00:34:28 GMT</pubDate>
+      <enclosure url="https://yaoyao-haoqi.github.io/yaoyao-podcast-feed/episodes/episode-908fe7d7-2026-12-30.mp3" length="4422988" type="audio/mpeg"/>
+      <guid isPermaLink="false">1da5a43d-0e07-4054-b113-99bc5548b28f</guid>
+      <itunes:duration>319</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>瑶瑶自己录的开场提问、中间一句和结尾拜拜，和小慕、乐乐一起讲地球是怎么来的，为什么只有地球上有我们。</itunes:summary>
+    </item>
     <item>
       <title>大海为什么是蓝蓝的</title>
       <description>小慕和乐乐给瑶瑶讲大海为什么是蓝蓝的：阳光里藏着彩虹，海水把蓝光留下来弹回我们的眼睛，水越深蓝色越明显，阴天和傍晚大海还会跟着天空变颜色。AI Generated</description>
