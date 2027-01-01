@@ -7,7 +7,7 @@
     <description>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识 AI Generated</description>
     <language>zh-CN</language>
     <copyright>© 2026 瑶瑶的好奇时间</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 00:35:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:33:49 GMT</lastBuildDate>
     <generator>Muse podcast feed (self-hosted mirror for Apple Podcasts Connect)</generator>
     <itunes:author>小慕和乐乐</itunes:author>
     <itunes:summary>小慕和乐乐给瑶瑶讲小朋友关心的话题、小故事和小知识。节目由 AI 生成，AI Generated。</itunes:summary>
@@ -26,6 +26,17 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>为什么会有新年</title>
+      <description>小慕和乐乐给瑶瑶讲为什么会有新年：地球围着太阳跑一圈就是一年，新年是地球跑完一圈回到起点的记号；还讲了四季、闰年和世界各地不同的新年。AI Generated</description>
+      <pubDate>Fri, 01 Jan 2027 00:33:49 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1529408876916289/abc5113b-8ab0-4bf5-8618-bd557668e0d1/ep-518c9e74-73d2-4b6f-8471-eba64b07bb14.mp3" length="6239588" type="audio/mpeg"/>
+      <guid isPermaLink="false">d9484b33-d02c-41f1-af13-b2bb297bbad4</guid>
+      <itunes:duration>388</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:summary>小慕和乐乐给瑶瑶讲为什么会有新年：地球围着太阳跑一圈就是一年，新年是地球跑完一圈回到起点的记号；还讲了四季、闰年和世界各地不同的新年。</itunes:summary>
+    </item>
     <item>
       <title>宇宙背景辐射是什么</title>
       <description>瑶瑶爸爸自己录的开场提问，和小慕、乐乐一起通俗易懂地讲宇宙背景辐射，结尾是瑶瑶自己录的拜拜。AI Generated</description>
